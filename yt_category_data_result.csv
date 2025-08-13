@@ -1,0 +1,32 @@
+,kind,category_id,Title,is_assignable
+0,youtube#videoCategory,1,Film & Animation,True
+1,youtube#videoCategory,2,Autos & Vehicles,True
+2,youtube#videoCategory,10,Music,True
+3,youtube#videoCategory,15,Pets & Animals,True
+4,youtube#videoCategory,17,Sports,True
+5,youtube#videoCategory,18,Short Movies,False
+6,youtube#videoCategory,19,Travel & Events,True
+7,youtube#videoCategory,20,Gaming,True
+8,youtube#videoCategory,21,Videoblogging,False
+9,youtube#videoCategory,22,People & Blogs,True
+10,youtube#videoCategory,23,Comedy,True
+11,youtube#videoCategory,24,Entertainment,True
+12,youtube#videoCategory,25,News & Politics,True
+13,youtube#videoCategory,26,Howto & Style,True
+14,youtube#videoCategory,27,Education,True
+15,youtube#videoCategory,28,Science & Technology,True
+16,youtube#videoCategory,30,Movies,False
+17,youtube#videoCategory,31,Anime/Animation,False
+18,youtube#videoCategory,32,Action/Adventure,False
+19,youtube#videoCategory,33,Classics,False
+20,youtube#videoCategory,34,Comedy,False
+21,youtube#videoCategory,35,Documentary,False
+22,youtube#videoCategory,36,Drama,False
+23,youtube#videoCategory,37,Family,False
+24,youtube#videoCategory,38,Foreign,False
+25,youtube#videoCategory,39,Horror,False
+26,youtube#videoCategory,40,Sci-Fi/Fantasy,False
+27,youtube#videoCategory,41,Thriller,False
+28,youtube#videoCategory,42,Shorts,False
+29,youtube#videoCategory,43,Shows,False
+30,youtube#videoCategory,44,Trailers,False
